@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08152f">
+  <meta name="description" content="Учебное приложение Академии профессионального образования СКФО">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Академия СКФО</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">А</div>
+    <div><div class="eyebrow">УЧЕБНОЕ ПРОСТРАНСТВО</div><strong>Академия СКФО</strong></div>
+    <button class="profile" aria-label="Профиль">ЗИ</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-tag">ТВОЯ УЧЁБА • ТВОЙ РИТМ</div>
+      <h1>Знания,<br><span>которые</span> ведут вперёд.</h1>
+      <p>Материалы, подготовка к экзаменам и новости академии — в одном месте.</p>
+      <button class="primary" data-go="materials">Открыть материалы <span>↗</span></button>
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+    </section>
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">БЫСТРЫЙ ДОСТУП</div><h2>Что изучаем?</h2></div><span class="spark">✳</span></div>
+      <div class="tiles">
+        <button class="tile blue" data-go="materials"><span class="tile-icon">▤</span><b>Материалы</b><small>Конспекты и учебники</small><span class="arrow">↗</span></button>
+        <button class="tile orange" data-go="exams"><span class="tile-icon">✎</span><b>Экзамены</b><small>Подготовка и тесты</small><span class="arrow">↗</span></button>
+        <button class="tile pink" data-go="teachers"><span class="tile-icon">♙</span><b>Преподаватели</b><small>Кафедры и контакты</small><span class="arrow">↗</span></button>
+        <button class="tile green" data-go="news"><span class="tile-icon">◈</span><b>Новости</b><small>События академии</small><span class="arrow">↗</span></button>
+      </div>
+    </section>
+    <section class="section feature">
+      <div><div class="eyebrow">ТВОЙ ПРОГРЕСС</div><h2>Шаг за шагом</h2><p>Собирай материалы, повторяй темы и готовься увереннее.</p></div>
+      <div class="progress-ring"><strong>0%</strong><small>старт</small></div>
+    </section>
+    <section class="section" id="content-area">
+      <div class="section-head"><div><div class="eyebrow">РАЗДЕЛ</div><h2 id="content-title">Материалы</h2></div></div>
+      <div class="placeholder" id="content-text">Здесь будут размещаться учебные PDF, конспекты и полезные ссылки.</div>
+    </section>
+  </main>
+  <nav class="bottom-nav">
+    <button class="active" data-go="home"><span>⌂</span>Главная</button>
+    <button data-go="materials"><span>▤</span>Учёба</button>
+    <button data-go="exams"><span>✎</span>Экзамены</button>
+    <button data-go="profile"><span>○</span>Профиль</button>
+  </nav>
+  <script src="app.js"></script>
+</body>
+</html>
