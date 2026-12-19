@@ -1,0 +1,2 @@
+# academy-skfo-mobile
+Красота
