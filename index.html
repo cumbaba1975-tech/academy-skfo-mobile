@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10172b">
+  <meta name="description" content="Образовательное приложение Академии СКФО">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Академия СКФО</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">А</div>
+        <div><span class="eyebrow">ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА</span><strong>Академия <em>СКФО</em></strong></div>
+      </div>
+      <button class="avatar" aria-label="Профиль" data-page="profile">С</button>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <div class="hero-glow"></div>
+        <span class="pill"><span class="pulse"></span> ТВОЯ УЧЁБА — ТВОЙ ПРОГРЕСС</span>
+        <h1>Знания,<br><span>которые</span> ведут вперёд.</h1>
+        <p>Материалы, экзамены и новости академии — в одном месте.</p>
+        <button class="primary-btn" data-page="exams">Перейти к подготовке <span>↗</span></button>
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading"><div><span class="eyebrow">БЫСТРЫЙ ДОСТУП</span><h2>Разделы академии</h2></div><span class="section-index">01 / 04</span></div>
+        <div class="feature-grid">
+          <button class="feature-card blue" data-page="materials"><span class="feature-icon">▤</span><strong>Учебные<br>материалы</strong><small>Конспекты и PDF</small><span class="card-arrow">↗</span></button>
+          <button class="feature-card red" data-page="exams"><span class="feature-icon">✳</span><strong>Подготовка<br>к экзаменам</strong><small>Тесты и вопросы</small><span class="card-arrow">↗</span></button>
+          <button class="feature-card orange" data-page="news"><span class="feature-icon">◈</span><strong>Новости<br>академии</strong><small>Важные объявления</small><span class="card-arrow">↗</span></button>
+          <button class="feature-card violet" data-page="teachers"><span class="feature-icon">♙</span><strong>Наши<br>преподаватели</strong><small>Люди академии</small><span class="card-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="section welcome-panel">
+        <div><span class="eyebrow">ТВОЯ УЧЕБНАЯ СРЕДА</span><h2>Всё необходимое<br>для нового уровня.</h2><p>Сохраняй полезное, повторяй темы и готовься к экзаменам в удобном темпе.</p></div>
+        <div class="panel-symbol">✦</div>
+      </section>
+      <section class="section">
+        <div class="section-heading"><div><span class="eyebrow">БУДЬ В КУРСЕ</span><h2>Последние новости</h2></div></div>
+        <article class="news-card"><div class="news-date">АКАДЕМИЯ · ОБЪЯВЛЕНИЯ</div><h3>Добро пожаловать в приложение академии!</h3><p>Здесь будут появляться учебные новости, объявления и важная информация.</p><span class="news-tag">СТАРТ ПЛАТФОРМЫ</span></article>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Основная навигация">
+      <button class="nav-item active" data-page="home"><span>⌂</span><small>Главная</small></button>
+      <button class="nav-item" data-page="materials"><span>▤</span><small>Материалы</small></button>
+      <button class="nav-item" data-page="exams"><span>✳</span><small>Экзамены</small></button>
+      <button class="nav-item" data-page="news"><span>◈</span><small>Новости</small></button>
+      <button class="nav-item" data-page="profile"><span>♙</span><small>Профиль</small></button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
